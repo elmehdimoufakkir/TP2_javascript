@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    transition: background 0.3s, color 0.3s;
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.light {
+    background: #f5f7fa;
+    color: #2c3e50;
+}
+
+.light button {
+    background: #2c3e50;
+    color: white;
+}
+
+.dark {
+    background: #1e1e1e;
+    color: #f5f7fa;
+}
+
+.dark button {
+    background: #f5f7fa;
+    color: #1e1e1e;
+}
